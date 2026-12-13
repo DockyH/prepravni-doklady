@@ -1,4 +1,6 @@
-# Přepravní doklady z telefonu
+![Přepravní doklady. Mobilní prototyp. Python a SQLite.](portfolio-uvod.jpg)
+
+# Přepravní doklady při výpadku spojení
 
 **Co když se fotografie uložila, ale řidiči na telefonu vypadl signál dřív, než dostal potvrzení?** Když zkusí odeslání znovu, v kanceláři má zůstat jediný doklad.
 
